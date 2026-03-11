@@ -31,7 +31,7 @@
     "inquirer": "^8.2.7",
     "mysql2": "^3.9.9",
     "pg": "^8.11.5",
-    "sequelize": "^6.37.3"
+    "sequelize": "^6.37.8"
   },
   "overrides": {
     "validator": "13.15.22"
